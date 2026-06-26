@@ -1,0 +1,846 @@
+/* style.css */
+
+
+
+*{
+
+  margin:0;
+
+  padding:0;
+
+  box-sizing:border-box;
+
+}
+
+
+
+body{
+
+  background:#f4f4f4;
+
+  font-family:'Poppins', sans-serif;
+
+  color:#222;
+
+}
+
+
+
+/* HEADER */
+
+
+
+/*.header{
+
+  width:100%;
+
+  height:42px;
+
+  background:#fff;
+
+  border-bottom:1px solid #cfcfcf;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  padding:0 12px;
+
+}
+
+
+
+.logo{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:6px;
+
+}
+
+
+
+.logo img{
+
+  width:16px;
+
+  height:16px;
+
+}
+
+
+
+.logo span{
+
+  font-family:'Playfair Display', serif;
+
+  font-size:18px;
+
+  font-style:italic;
+
+  font-weight:600;
+
+}
+
+
+
+.menu{
+
+  display:flex;
+
+  gap:12px;
+
+}
+
+
+
+.menu a{
+
+  text-decoration:none;
+
+  color:#111;
+
+  font-size:9px;
+
+}
+
+
+
+.menu i{
+
+  margin-right:3px;
+
+}*/
+
+
+
+.header{
+
+  width:100%;
+
+  height:55px;
+
+  background:#fff;
+
+  border-bottom:1px solid #dcdcdc;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  padding:0 18px;
+
+}
+
+
+
+.logo{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:8px;
+
+}
+
+
+
+.logo img{
+
+  width:24px;
+
+  height:24px;
+
+}
+
+
+
+.logo span{
+
+  font-family:'Playfair Display', serif;
+
+  font-size:27px;
+
+  font-style:italic;
+
+}
+
+
+
+.menu{
+
+  display:flex;
+
+  gap:18px;
+
+}
+
+
+
+.menu a{
+
+  text-decoration:none;
+
+  color:#222;
+
+  font-size:12px;
+
+}
+
+
+
+.menu i{
+
+  font-size:11px;
+
+  margin-right:3px;
+
+}
+
+
+
+/* CONTAINER */
+
+
+
+.container{
+
+  width:92%;
+
+  max-width:1100px;
+
+  margin:34px auto 0;
+
+}
+
+
+
+/* PROFILE */
+
+
+
+.profile-card{
+
+  width:100%;
+
+}
+
+
+
+.banner{
+
+  width:100%;
+
+  height:110px;
+
+  border-radius:20px 20px 0 0;
+
+  background:linear-gradient(90deg,#b23fff,#ff2d95);
+
+}
+
+
+
+.profile-content{
+
+  padding:0 40px 0 40px;
+
+  position:relative;
+
+}
+
+
+
+.profile-image{
+
+  position:absolute;
+
+  top:-42px;
+
+  left:35px;
+
+}
+
+
+
+.profile-image img{
+
+  width:95px;
+
+  height:95px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  border:3px solid #000;
+
+}
+
+
+
+.profile-info{
+
+  padding-top:55px;
+
+}
+
+
+
+.profile-info h1{
+
+  font-family:'Playfair Display', serif;
+
+  font-size:28px;
+
+  font-weight:500;
+
+}
+
+
+
+.username{
+
+  font-size:14px;
+
+  margin-top:3px;
+
+}
+
+
+
+.bio{
+
+  font-size:15px;
+
+  margin-top:2px;
+
+}
+
+
+
+.location-date{
+
+  margin-top:10px;
+
+  font-size:14px;
+
+  color:#333;
+
+}
+
+
+
+.location-date i{
+
+  margin-right:5px;
+
+}
+
+
+
+/* BUTTONS */
+
+
+
+.buttons{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:40px;
+
+  margin-top:30px;
+
+}
+
+
+
+.follow-btn{
+
+  width:145px;
+
+  height:42px;
+
+  border:none;
+
+  border-radius:25px;
+
+  background:linear-gradient(90deg,#9333ea,#d946ef);
+
+  color:#fff;
+
+  font-size:15px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+}
+
+
+
+.follow-btn i{
+
+  margin-right:6px;
+
+}
+
+
+
+.unfollow-btn{
+
+  background:none;
+
+  border:none;
+
+  color:#ff2d2d;
+
+  font-size:15px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+}
+
+
+
+.unfollow-btn i{
+
+  margin-right:6px;
+
+}
+
+
+
+/* STATS */
+
+
+
+.stats{
+
+  display:flex;
+
+  gap:50px;
+
+  margin-top:36px;
+
+}
+
+
+
+.stats strong{
+
+  display:block;
+
+  font-size:19px;
+
+  font-weight:500;
+
+}
+
+
+
+.stats span{
+
+  font-size:13px;
+
+}
+
+
+
+/* DIVIDER */
+
+
+
+.divider{
+
+  width:75%;
+
+  height:1px;
+
+  background:#ccc;
+
+  margin:38px auto 0;
+
+}
+
+
+
+/* TABS */
+
+
+
+.tabs{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  margin-top:22px;
+
+  padding:0 45px;
+
+}
+
+
+
+.tabs button{
+
+  width:128px;
+
+  height:38px;
+
+  border:none;
+
+  border-radius:22px;
+
+  background:#e9d7e7;
+
+  color:#b83fff;
+
+  font-size:12px;
+
+  cursor:pointer;
+
+  position:relative;
+
+}
+
+
+
+.tabs button::after{
+
+  content:"";
+
+  position:absolute;
+
+  bottom:7px;
+
+  left:16px;
+
+  width:95px;
+
+  height:1px;
+
+  background:#c76bff;
+
+}
+
+
+
+/* POST */
+
+
+
+.post{
+
+  margin-top:85px;
+
+}
+
+
+
+.post-header{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:flex-start;
+
+}
+
+
+
+.user{
+
+  display:flex;
+
+  align-items:flex-start;
+
+  gap:12px;
+
+}
+
+
+
+.user img{
+
+  width:52px;
+
+  height:52px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+}
+
+
+
+.user-info h3{
+
+  font-size:22px;
+
+  font-family:'Playfair Display', serif;
+
+  font-weight:500;
+
+}
+
+
+
+.user-info p{
+
+  font-size:14px;
+
+}
+
+
+
+.post-date{
+
+  text-align:right;
+
+}
+
+
+
+.post-date span{
+
+  display:block;
+
+  font-size:13px;
+
+  margin-bottom:4px;
+
+}
+
+
+
+.post-date small{
+
+  color:#b23fff;
+
+  font-size:12px;
+
+}
+
+
+
+.caption{
+
+  margin-top:18px;
+
+  font-size:14px;
+
+  line-height:22px;
+
+}
+
+
+
+.post-image{
+
+  margin-top:22px;
+
+}
+
+
+
+.post-image img{
+
+  width:100%;
+
+  display:block;
+
+}
+
+
+
+/* ACTIONS */
+
+
+
+.actions{
+
+  display:flex;
+
+  gap:22px;
+
+  margin-top:18px;
+
+  margin-left:50px;
+
+}
+
+
+
+.actions span{
+
+  font-size:13px;
+
+  color:#333;
+
+  cursor:pointer;
+
+}
+
+
+
+.actions i{
+
+  margin-right:5px;
+
+}
+
+
+
+.liked{
+
+  color:#ff3a3a;
+
+}
+
+
+
+/* FOOTER */
+
+
+
+.footer{
+
+  width:100%;
+
+  background:#18253b;
+
+  color:#fff;
+
+  text-align:center;
+
+  padding:34px 20px;
+
+  margin-top:90px;
+
+}
+
+
+
+.footer p{
+
+  font-size:11px;
+
+  margin-bottom:4px;
+
+}
+
+
+
+/* RESPONSIVO */
+
+
+
+@media(max-width:800px){
+
+
+
+  .header{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:10px;
+
+    gap:8px;
+
+  }
+
+
+
+  .menu{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+  }
+
+
+
+  .profile-content{
+
+    padding:0 20px;
+
+  }
+
+
+
+  .buttons{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+  }
+
+
+
+  .stats{
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+  }
+
+
+
+  .tabs{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    align-items:center;
+
+  }
+
+
+
+  .post-header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+  }
+
+
+
+  .actions{
+
+    margin-left:0;
+
+    flex-wrap:wrap;
+
+  }
+.actions .liked.active {
+  color: #ff3a3a; /* vermelho vivo */
+}
+
+
+
+}        

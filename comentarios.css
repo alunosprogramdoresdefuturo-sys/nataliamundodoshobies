@@ -1,0 +1,169 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#f4f4f4;
+font-family:'Poppins',sans-serif;
+color:#222;
+}
+
+/* HEADER */
+
+.header{
+height:55px;
+background:#fff;
+border-bottom:1px solid #ddd;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 20px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.logo img{
+width:24px;
+height:24px;
+}
+
+.logo span{
+font-family:'Playfair Display',serif;
+font-size:24px;
+font-style:italic;
+}
+
+.back-btn{
+text-decoration:none;
+color:#a020f0;
+font-size:14px;
+}
+
+/* POST */
+
+.post-preview{
+width:650px;
+max-width:95%;
+background:#fff;
+margin:40px auto;
+padding:25px;
+border-radius:12px;
+}
+
+.user{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:15px;
+}
+
+.user img{
+width:50px;
+height:50px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.user h3{
+font-size:15px;
+}
+
+.user p{
+font-size:12px;
+color:#666;
+}
+
+.caption{
+margin-bottom:20px;
+line-height:24px;
+}
+
+.post-image{
+width:100%;
+border-radius:10px;
+}
+
+/* COMENTÁRIOS */
+
+.comment-box{
+width:650px;
+max-width:95%;
+background:#fff;
+margin:20px auto 50px;
+padding:25px;
+border-radius:12px;
+}
+
+.comment-box h2{
+margin-bottom:20px;
+font-family:'Playfair Display',serif;
+}
+
+.new-comment textarea{
+width:100%;
+height:100px;
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+resize:none;
+font-family:'Poppins';
+}
+
+.new-comment button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+background:#a020f0;
+color:#fff;
+border-radius:8px;
+cursor:pointer;
+}
+
+.comments{
+margin-top:30px;
+}
+
+.comment{
+display:flex;
+gap:12px;
+margin-bottom:20px;
+padding-bottom:20px;
+border-bottom:1px solid #eee;
+}
+
+.comment img{
+width:45px;
+height:45px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.comment-content h4{
+font-size:14px;
+margin-bottom:4px;
+}
+
+.comment-content p{
+font-size:13px;
+line-height:20px;
+color:#444;
+}
+
+@media(max-width:700px){
+
+.logo span{
+font-size:18px;
+}
+
+.post-preview,
+.comment-box{
+padding:18px;
+}
+
+}

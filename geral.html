@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo dos Hobbies</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header Global -->
+  <header>
+    <h1><i class="fa-solid fa-heart"></i> Mundo dos Hobbies</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Início</a></li>
+        <li><a href="feed.html"><i class="fa-solid fa-newspaper"></i> Feed</a></li>
+        <li><a href="explorar.html"><i class="fa-solid fa-compass"></i> Explorar</a></li>
+        <li><a href="ranking.html"><i class="fa-solid fa-trophy"></i> Ranking</a></li>
+        <li><a href="perfil.html"><i class="fa-solid fa-user"></i> Perfil</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Página Início -->
+  <section class="hero">
+    <h2>Compartilhe Seus Hobbies e Descubra Novos Mundos</h2>
+    <p>Uma rede social global para apaixonados por hobbies. Poste, aprenda e conecte-se!</p>
+    <button>Ver Feed</button>
+    <button>Explorar Hobbies</button>
+  </section>
+
+  <!-- Página Feed -->
+  <section class="feed">
+    <h2><i class="fa-solid fa-fire"></i> Feed de Hobbies</h2>
+    <div class="new-post">
+      <textarea placeholder="Compartilhe algo sobre seu hobby..."></textarea>
+      <button><i class="fa-solid fa-paper-plane"></i> Publicar</button>
+    </div>
+    <article class="post">
+      <h3>Maria Silva <span>@mariasilva</span> <small>05/03/2026</small></h3>
+      <p><strong>Culinária:</strong> Acabei de fazer esse bolo incrível 🍫</p>
+      <img src="/bolo.png" alt="Bolo de chocolate">
+      <div class="actions">
+        <span><i class="fa-solid fa-heart"></i> 342</span>
+        <span><i class="fa-solid fa-comment"></i> 2</span>
+        <span><i class="fa-solid fa-share"></i> Compartilhar</span>
+      </div>
+    </article>
+    <button class="load-more"><i class="fa-solid fa-plus"></i> Carregar Mais Posts</button>
+  </section>
+
+  <!-- Página Explorar -->
+  <section class="explorar">
+    <h2>Explore Categorias</h2>
+    <div class="grid">
+      <div class="card"><i class="fa-solid fa-music"></i><p>Música</p></div>
+      <div class="card"><i class="fa-solid fa-utensils"></i><p>Culinária</p></div>
+      <div class="card"><i class="fa-solid fa-paintbrush"></i><p>Arte</p></div>
+      <div class="card"><i class="fa-solid fa-person-dancing"></i><p>Dança</p></div>
+      <div class="card"><i class="fa-solid fa-camera"></i><p>Fotografia</p></div>
+    </div>
+  </section>
+
+  <!-- Página Ranking -->
+  <section class="ranking">
+    <h2><i class="fa-solid fa-crown"></i> Ranking Anual 2026</h2>
+    <ol>
+      <li><i class="fa-solid fa-medal"></i> Ana Costa (@anadanca) - 789 posts</li>
+      <li>Laura Oliveira (@laurabakes) - 623 posts</li>
+      <li>João Santos (@joaoarte) - 512 posts</li>
+      <li>Carlos Mendes (@carlosmusic) - 445 posts</li>
+      <li>Pedro Alves (@pedroguitar) - 356 posts</li>
+    </ol>
+  </section>
+
+  <!-- Página Perfil -->
+  <section class="profile-banner">
+    <div class="banner"></div>
+    <div class="profile-info">
+      <img src="/perfil.png" alt="Foto de perfil" class="profile-pic">
+      <h2>Você <span>@voce</span></h2>
+      <p>Apaixonado(a) por hobbies!</p>
+      <p><i class="fa-solid fa-location-dot"></i> Brasil • <i class="fa-solid fa-calendar"></i> Entrou em janeiro de 2025</p>
+      <div class="stats">
+        <span><strong>56</strong> Posts</span>
+        <span><strong>234</strong> Seguidores</span>
+        <span><strong>189</strong> Seguindo</span>
+      </div>
+    </div>
+    <section class="tabs">
+      <button class="active">Posts</button>
+      <button>Sobre</button>
+    </section>
+    <section class="tab-content">
+      <div class="posts">
+        <p>Nenhum post ainda — Comece a compartilhar seus hobbies!</p>
+      </div>
+    </section>
+  </section>
+
+  <!-- Footer Global -->
+  <footer>
+    <p>Conecte-se com pessoas apaixonadas por hobbies ao redor do mundo! ✨</p>
+    <p>© 2026 Mundo dos Hobbies. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
